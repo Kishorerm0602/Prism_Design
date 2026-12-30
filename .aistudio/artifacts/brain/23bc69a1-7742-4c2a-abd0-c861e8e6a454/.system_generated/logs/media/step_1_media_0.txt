@@ -1,0 +1,1609 @@
+MACHAAA! 🔥 Now we're talking about something much bigger.
+
+I want to turn **FlowCanvas into a professional visual engineering ecosystem**, not just another drawing application.
+
+Think of combining the capabilities of Excalidraw, Miro, Lucidchart, FigJam, Draw.io, Whimsical and a node-based visual programming environment into one original product.
+
+Our objective is to build a platform that students, software developers, biomedical engineers, architects, researchers, designers and businesses can genuinely use.
+
+# FLOWCANVAS
+### Imagine. Connect. Create. Engineer.
+
+**Product vision:** An intelligent, infinite visual workspace for designing, documenting, analysing, presenting and managing ideas through interactive diagrams, workflows, mind maps and visual engineering tools.
+
+
+
+# 1. Complete product ecosystem
+
+I propose dividing FlowCanvas into 20 major modules.
+
+| No. | Module | Main purpose |
+|---|---|---|
+| 01 | Infinite Canvas | Unlimited visual workspace |
+| 02 | Shape Studio | Advanced shape creation |
+| 03 | Connector Engine | Intelligent connections |
+| 04 | Mind Map Studio | Idea organisation |
+| 05 | Flowchart Designer | Process visualisation |
+| 06 | UML Designer | Software architecture |
+| 07 | Wireframe Studio | UI/UX design |
+| 08 | Diagram Intelligence | AI diagram generation |
+| 09 | Engineering Workspace | Technical diagrams |
+| 10 | Layer Management | Advanced object organisation |
+| 11 | Collaboration | Team-based editing |
+| 12 | Presentation Studio | Diagram presentations |
+| 13 | Version Control | Document history |
+| 14 | Template Marketplace | Ready-made templates |
+| 15 | Asset Library | Images, icons and components |
+| 16 | Data Visualisation | Charts and graphs |
+| 17 | Workflow Automation | Visual process automation |
+| 18 | Export & Import | Multiple file formats |
+| 19 | Plugin Ecosystem | Extend application functionality |
+| 20 | Analytics Dashboard | Workspace insights |
+
+Now let's break these down.
+
+---
+
+# 2. MODULE 01 – Infinite Canvas Engine
+
+This is the heart of FlowCanvas.
+
+### Basic functionality
+- Infinite horizontal and vertical canvas.
+- Mouse-wheel zoom.
+- Trackpad zoom.
+- Pan using middle mouse button.
+- Spacebar + drag to pan.
+- Zoom to fit.
+- Zoom to selection.
+- Zoom percentage indicator.
+- Minimap navigation.
+- Grid background.
+- Dot-grid and line-grid options.
+- Snap-to-grid.
+- Smart alignment guides.
+- Canvas background customisation.
+- Multiple canvas pages.
+- Canvas duplication.
+- Canvas reset.
+- Full-screen mode.
+
+### Advanced functionality
+- Multiple viewports.
+- Canvas boundaries as an optional setting.
+- Object coordinate system.
+- High-performance rendering.
+- Viewport culling.
+- Efficient rendering for thousands of objects.
+- Spatial indexing.
+- Smooth zoom transitions.
+- Adaptive rendering quality.
+
+**Engineering advantage:** Demonstrates coordinate transformations, rendering optimisation and performance engineering.
+
+# 3. MODULE 02 – Advanced Shape Studio
+
+
+
+### Basic shapes
+- Rectangle.
+- Rounded rectangle.
+- Circle.
+- Ellipse.
+- Triangle.
+- Diamond.
+- Pentagon.
+- Hexagon.
+- Star.
+- Polygon.
+- Line.
+- Arrow.
+- Arc.
+
+### Advanced shapes
+- Parallelogram.
+- Trapezoid.
+- Cylinder.
+- Database symbol.
+- Cloud.
+- Document symbol.
+- Decision diamond.
+- Process symbol.
+- Terminator.
+- Predefined flowchart shapes.
+- Custom SVG shapes.
+
+### Object manipulation
+- Resize.
+- Rotate.
+- Flip horizontally.
+- Flip vertically.
+- Duplicate.
+- Delete.
+- Lock.
+- Hide.
+- Group.
+- Ungroup.
+- Copy and paste.
+- Multi-select.
+- Alignment.
+- Distribution.
+- Snap positioning.
+
+### Styling
+- Fill colours.
+- Gradient fills.
+- Border colours.
+- Border thickness.
+- Border styles.
+- Transparency.
+- Corner radius.
+- Shadow.
+- Opacity.
+- Typography.
+- Text alignment.
+
+# 4. MODULE 03 – Intelligent Connector Engine
+
+This should be one of our strongest engineering components.
+
+Features:
+- Straight connectors.
+- Curved connectors.
+- Orthogonal connectors.
+- Elbow connectors.
+- One-way arrows.
+- Two-way arrows.
+- Dashed connectors.
+- Dotted connectors.
+- Connection labels.
+- Automatic anchor points.
+- Connection routing.
+- Collision avoidance.
+- Automatic connector adjustment.
+- Connection direction indicators.
+- Connector branching.
+
+### Advanced functionality
+
+When a user moves a connected object, its connectors should automatically adjust.
+
+When two shapes overlap, the routing engine should try to find a readable path.
+
+Add connection validation to prevent invalid or broken references.
+
+# 5. MODULE 04 – Mind Map Studio
+
+
+
+Features:
+- Central topic.
+- Parent nodes.
+- Child nodes.
+- Sibling nodes.
+- Multiple branches.
+- Radial mind maps.
+- Tree layouts.
+- Left-to-right layouts.
+- Right-to-left layouts.
+- Collapsible branches.
+- Node colours.
+- Node icons.
+- Node descriptions.
+- Node attachments.
+- Automatic layout.
+- Branch reordering.
+- Relationship lines.
+- Focus mode.
+
+### Unique feature: AI Mind Mapping
+
+User enters:
+
+"Explain artificial intelligence in healthcare."
+
+FlowCanvas generates a structured mind map containing:
+- Machine learning.
+- Medical imaging.
+- Clinical decision support.
+- Drug discovery.
+- Predictive analytics.
+- Healthcare robotics.
+
+# 6. MODULE 05 – Professional Flowchart Designer
+
+Features:
+- Process flowcharts.
+- Decision flowcharts.
+- Business workflows.
+- Hospital workflows.
+- Software workflows.
+- Data-processing workflows.
+- Swimlane diagrams.
+- Conditional branches.
+- Start/end nodes.
+- Process nodes.
+- Decision nodes.
+- Input/output nodes.
+- Connector labels.
+
+### Advanced functionality
+- Automatic flowchart alignment.
+- Automatic node distribution.
+- Workflow validation.
+- Missing connection detection.
+- Unreachable node detection.
+- Circular path detection.
+- Conditional branch validation.
+- Flowchart execution simulation.
+
+Imagine users creating a patient admission workflow and simulating the process step by step.
+
+# 7. MODULE 06 – UML & Software Architecture Studio
+
+
+
+Support:
+
+1. Class diagrams.
+2. Use-case diagrams.
+3. Sequence diagrams.
+4. Activity diagrams.
+5. State-machine diagrams.
+6. Component diagrams.
+7. Deployment diagrams.
+8. Entity relationship diagrams.
+9. Package diagrams.
+10. Object diagrams.
+
+### Advanced features
+- Class relationship modelling.
+- Inheritance.
+- Aggregation.
+- Composition.
+- Interface implementation.
+- Database relationships.
+- Automatic UML layouts.
+- Code-to-UML generation.
+- UML-to-documentation export.
+
+# 8. MODULE 07 – UI/UX Wireframe Studio
+
+Features:
+- Website wireframing.
+- Mobile application wireframing.
+- Desktop application wireframing.
+- Navigation bars.
+- Buttons.
+- Input fields.
+- Cards.
+- Tables.
+- Modals.
+- Sidebars.
+- Navigation menus.
+- Form components.
+- Responsive layout frames.
+- Reusable components.
+- Design systems.
+- Colour libraries.
+- Typography libraries.
+
+Advanced:
+- Interactive prototypes.
+- Clickable hotspots.
+- Screen transitions.
+- Prototype preview.
+- User journey mapping.
+- UI flow generation.
+
+# 9. MODULE 08 – AI Diagram Intelligence
+
+This is our flagship differentiator. 🤖
+
+### AI diagram generator
+
+Accept natural-language prompts.
+
+Example:
+
+"Design an IoT-based patient monitoring system using ESP32, MAX30102, temperature sensor and cloud monitoring."
+
+Generate a diagram containing:
+- Patient.
+- Sensors.
+- ESP32.
+- Data acquisition.
+- Communication layer.
+- Cloud storage.
+- Monitoring dashboard.
+- Alert system.
+
+### AI capabilities
+
+- Text-to-flowchart.
+- Text-to-mind-map.
+- Text-to-UML.
+- Text-to-system architecture.
+- Text-to-network diagram.
+- Text-to-wireframe.
+- Diagram explanation.
+- Diagram summarisation.
+- Diagram error detection.
+- Diagram improvement suggestions.
+- Automatic labelling.
+- Automatic layout optimisation.
+- Diagram conversion.
+- Natural-language object editing.
+
+### AI assistant
+
+Add a conversational assistant that understands the current canvas.
+
+Example commands:
+
+- "Make this diagram symmetrical."
+- "Add a database after the API layer."
+- "Connect all disconnected nodes."
+- "Explain this architecture."
+- "Find possible bottlenecks."
+- "Convert this workflow into a sequence diagram."
+
+AI must generate structured diagram data that the application validates before rendering. Never allow AI output to bypass application integrity checks.
+
+# 10. MODULE 09 – Engineering Workspace
+
+This is where FlowCanvas can become especially interesting for technical users.
+
+### Electrical engineering
+- Resistors.
+- Capacitors.
+- Inductors.
+- Diodes.
+- Transistors.
+- Op-amps.
+- Batteries.
+- Ground symbols.
+- Voltage sources.
+- Current sources.
+- Logic gates.
+- Circuit connectors.
+
+### Biomedical engineering
+- ECG system diagrams.
+- EEG acquisition architecture.
+- EMG instrumentation.
+- Pulse oximeter architecture.
+- Patient monitoring systems.
+- Medical device block diagrams.
+- Biomedical signal-processing pipelines.
+- Hospital information systems.
+- Medical imaging workflows.
+
+### Other engineering domains
+- Mechanical system diagrams.
+- Industrial process diagrams.
+- Robotics architecture.
+- IoT system diagrams.
+- Communication networks.
+- Embedded system architecture.
+
+**Advanced feature:** Component libraries with editable specifications and metadata.
+
+# 11. MODULE 10 – Layer Management
+
+Features:
+- Multiple layers.
+- Rename layers.
+- Lock layers.
+- Hide layers.
+- Reorder layers.
+- Group layers.
+- Layer visibility.
+- Layer opacity.
+- Layer duplication.
+- Layer deletion.
+- Layer-specific selection.
+
+Add an object properties panel that displays dimensions, position, rotation and styling.
+
+# 12. MODULE 11 – Collaboration Workspace
+
+Features:
+- Shared diagrams.
+- Multiple collaborators.
+- User presence indicators.
+- Live cursors.
+- Comments.
+- Mentions.
+- Shared workspaces.
+- Permission management.
+- Read-only mode.
+- Collaborative presentation.
+
+Advanced:
+- Real-time object synchronisation.
+- Conflict resolution.
+- Collaborative undo strategy.
+- Presence management.
+- Change attribution.
+
+This requires a backend and a real-time synchronisation architecture, so treat it as an expansion beyond the local-first MVP.
+
+# 13. MODULE 12 – Presentation Studio
+
+Features:
+- Create presentation frames.
+- Arrange presentation sequences.
+- Add titles and descriptions.
+- Set transition effects.
+- Full-screen presentation.
+- Presenter notes.
+- Automatic frame navigation.
+- Export presentation.
+
+Allow users to convert an entire diagram into a step-by-step explanation.
+
+# 14. MODULE 13 – Version Control
+
+Features:
+- Automatic snapshots.
+- Manual save points.
+- Version history.
+- Restore previous versions.
+- Compare revisions.
+- Revision descriptions.
+- Timestamped changes.
+- Change tracking.
+
+Add a timeline showing how the diagram evolved.
+
+# 15. MODULE 14 – Template Marketplace
+
+Provide ready-to-use templates.
+
+Categories:
+
+- Software development.
+- Business management.
+- Education.
+- Healthcare.
+- Biomedical engineering.
+- Electrical engineering.
+- AI and machine learning.
+- Networking.
+- Research.
+- Personal productivity.
+
+Users should be able to:
+- Browse templates.
+- Preview templates.
+- Duplicate templates.
+- Favourite templates.
+- Create custom templates.
+- Import and export templates.
+
+# 16. MODULE 15 – Asset Library
+
+Features:
+- Icons.
+- Illustrations.
+- SVG assets.
+- Images.
+- Custom shapes.
+- Uploaded files.
+- Reusable components.
+- Recently used assets.
+- Favourite assets.
+- Search and categorisation.
+
+# 17. MODULE 16 – Data Visualisation
+
+Features:
+- Bar charts.
+- Line charts.
+- Pie charts.
+- Donut charts.
+- Area charts.
+- Scatter plots.
+- Flow diagrams.
+- Sankey diagrams.
+- Network graphs.
+- Timeline visualisation.
+
+Allow users to enter datasets and generate visualisations.
+
+# 18. MODULE 17 – Workflow Automation
+
+Build a visual automation engine.
+
+Structure:
+
+`TRIGGER → CONDITION → ACTION`
+
+Examples:
+
+- When a node is created, automatically assign a default style.
+- When a flowchart is completed, run validation.
+- When a diagram is exported, save a version snapshot.
+- When a project is updated, refresh related visualisations.
+
+# 19. MODULE 18 – Import and Export Engine
+
+### Export
+- PNG.
+- JPEG.
+- SVG.
+- PDF.
+- JSON.
+- Mermaid.
+- CSV for supported structured diagrams.
+
+### Import
+- JSON project files.
+- SVG.
+- PNG as an embedded canvas asset.
+- Mermaid syntax.
+- CSV for supported graph structures.
+
+Preserve editable object information wherever the format permits it.
+
+# 20. MODULE 19 – Plugin Ecosystem
+
+Allow developers to extend FlowCanvas.
+
+Potential plugins:
+
+- Custom shape libraries.
+- Diagram generators.
+- Engineering symbol packs.
+- Data visualisation tools.
+- External integrations.
+- Custom export formats.
+- AI extensions.
+
+Design a plugin API with controlled permissions and isolated execution.
+
+# 21. MODULE 20 – Analytics Dashboard
+
+Show:
+- Total diagrams.
+- Total objects.
+- Recently modified diagrams.
+- Most-used tools.
+- Export statistics.
+- Template usage.
+- Workspace activity.
+- Storage utilisation.
+- Recent versions.
+
+---
+
+# 22. PREMIUM DESIGN SYSTEM
+
+I want FlowCanvas to look like a commercial design product.
+
+
+
+### Recommended palette
+
+| Element | Hex |
+|---|---|
+| Main background | `#F8FAFC` |
+| Canvas | `#FFFFFF` |
+| Sidebar | `#F1F5F9` |
+| Primary purple | `#635BFF` |
+| Electric blue | `#3B82F6` |
+| Cyan | `#06B6D4` |
+| Orange | `#F59E0B` |
+| Green | `#10B981` |
+| Main text | `#172033` |
+| Secondary text | `#64748B` |
+| Border | `#E2E8F0` |
+
+### Interface layout
+
+**Top navigation**
+- FlowCanvas logo.
+- Document name.
+- Save indicator.
+- Undo.
+- Redo.
+- Share.
+- Export.
+- Profile.
+
+**Left toolbar**
+- Select.
+- Hand.
+- Pencil.
+- Eraser.
+- Text.
+- Shapes.
+- Connectors.
+- Mind map.
+- Templates.
+- Assets.
+
+**Central canvas**
+- Infinite drawing surface.
+- Grid.
+- Selection indicators.
+- Object handles.
+- Connection anchors.
+
+**Right properties panel**
+- Position.
+- Dimensions.
+- Rotation.
+- Fill.
+- Stroke.
+- Typography.
+- Layer.
+- Opacity.
+
+**Bottom navigation**
+- Zoom.
+- Minimap.
+- Page navigation.
+- Canvas settings.
+
+---
+
+# 23. MASTER TECHNOLOGY STACK
+
+| Layer | Technology |
+|---|---|
+| Frontend | React + TypeScript |
+| Build | Vite |
+| Styling | Tailwind CSS |
+| UI Components | shadcn/ui |
+| Icons | Lucide React |
+| Rendering | SVG + Canvas |
+| State | Zustand |
+| Geometry | Custom geometry engine |
+| Drag and drop | Pointer Events API |
+| Database | IndexedDB |
+| Persistence | idb |
+| Undo/Redo | Custom command/history engine |
+| Charts | Recharts |
+| AI | Gemini API |
+| Backend | FastAPI |
+| Database server | PostgreSQL |
+| Real-time | WebSockets |
+| Authentication | JWT |
+| Testing | Vitest + Playwright |
+| Deployment | Vercel + Render |
+
+**Architecture recommendation:** Start with SVG for editable objects, connectors and selection handles. Use Canvas for high-volume rendering where necessary. Don't try to build every feature using one rendering technology.
+
+---
+
+# 24. MASTER PROMPT – COMPLETE DEVELOPMENT INSTRUCTION
+
+This is the main prompt. You can paste it into Cursor, Claude Code or another capable coding agent.
+
+# PROJECT NAME: FLOWCANVAS
+
+## TAGLINE
+Imagine. Connect. Create. Engineer.
+
+## PRODUCT CATEGORY
+Advanced Visual Workspace, Diagramming Platform, Engineering Design Environment and AI-Powered Whiteboard.
+
+## PRODUCT VISION
+
+Develop FLOWCANVAS as a professional, highly interactive, extensible visual workspace that combines diagramming, mind mapping, flowchart design, engineering visualisation, wireframing, data visualisation and intelligent diagram generation.
+
+The application should provide the visual flexibility of an infinite whiteboard and the precision of a professional diagram editor.
+
+Study the interaction patterns of Excalidraw, Miro, Lucidchart, Draw.io, FigJam and Whimsical as functional references.
+
+Do not copy proprietary assets, source code, branding or exact visual layouts.
+
+Create an independent product identity and original implementation.
+
+The final product must be functional, responsive, maintainable and suitable for a real-world software portfolio.
+
+==================================================
+1. CORE PRODUCT REQUIREMENTS
+==================================================
+
+Build a professional application that supports:
+
+- Infinite canvas.
+- Shape creation.
+- Object editing.
+- Freehand drawing.
+- Intelligent connectors.
+- Mind mapping.
+- Flowchart design.
+- UML diagrams.
+- Software architecture diagrams.
+- UI wireframing.
+- Biomedical engineering diagrams.
+- Electrical engineering diagrams.
+- Data visualisation.
+- AI-assisted diagram creation.
+- Presentation mode.
+- Document export.
+- Version history.
+- Template management.
+- Advanced keyboard shortcuts.
+
+Do not implement these as disconnected demo screens.
+
+All modules must share a consistent document model and canvas engine.
+
+==================================================
+2. VISUAL DESIGN SYSTEM
+==================================================
+
+Create an original premium visual identity.
+
+PRIMARY COLOURS:
+
+Background: #F8FAFC
+Canvas: #FFFFFF
+Sidebar: #F1F5F9
+Primary: #635BFF
+Secondary: #3B82F6
+Cyan: #06B6D4
+Orange: #F59E0B
+Success: #10B981
+Danger: #F43F5E
+Text: #172033
+Secondary Text: #64748B
+Border: #E2E8F0
+
+Support a complete dark theme.
+
+Design requirements:
+
+- Minimal professional interface.
+- Excellent visual hierarchy.
+- Consistent typography.
+- 8px spacing system.
+- CSS design tokens.
+- Subtle borders.
+- Carefully controlled shadows.
+- Smooth 150–200ms interactions.
+- Accessible controls.
+- Keyboard focus indicators.
+- Reduced-motion support.
+- Responsive layouts.
+
+Avoid excessive gradients, neon effects and unnecessary visual decorations.
+
+==================================================
+3. APPLICATION SHELL
+==================================================
+
+Create:
+
+TOP NAVIGATION:
+- Brand.
+- Document title.
+- Rename document.
+- Undo.
+- Redo.
+- Save status.
+- Share.
+- Export.
+- User menu.
+
+LEFT TOOLBAR:
+- Selection.
+- Hand.
+- Pencil.
+- Eraser.
+- Text.
+- Rectangle.
+- Circle.
+- Diamond.
+- Triangle.
+- Polygon.
+- Arrow.
+- Line.
+- Connector.
+- Mind map.
+- Templates.
+- Assets.
+
+CENTRAL CANVAS:
+- Infinite workspace.
+- Zoom.
+- Pan.
+- Grid.
+- Selection.
+- Object manipulation.
+- Connection anchors.
+
+RIGHT PROPERTIES PANEL:
+- Position.
+- Width.
+- Height.
+- Rotation.
+- Fill.
+- Stroke.
+- Opacity.
+- Font.
+- Alignment.
+- Layer order.
+- Object metadata.
+
+BOTTOM STATUS BAR:
+- Zoom level.
+- Selected object count.
+- Canvas dimensions.
+- Minimap.
+- Page navigation.
+
+Panels must be collapsible.
+
+==================================================
+4. INFINITE CANVAS ENGINE
+==================================================
+
+Implement:
+
+- Infinite workspace coordinates.
+- Pan and zoom.
+- Zoom to fit.
+- Zoom to selection.
+- Minimap.
+- Grid.
+- Snap-to-grid.
+- Smart alignment.
+- Multiple canvas pages.
+- Full-screen mode.
+- Canvas backgrounds.
+- Coordinate transformation.
+- Viewport optimisation.
+
+Use a stable world-coordinate model independent of screen dimensions.
+
+Prevent objects from jumping during zoom, pan or resize.
+
+==================================================
+5. SHAPE ENGINE
+==================================================
+
+Support:
+
+- Rectangle.
+- Rounded rectangle.
+- Circle.
+- Ellipse.
+- Triangle.
+- Diamond.
+- Polygon.
+- Star.
+- Hexagon.
+- Cylinder.
+- Parallelogram.
+- Trapezoid.
+- Cloud.
+- Document.
+- Custom SVG shapes.
+
+Implement:
+
+- Create.
+- Select.
+- Multi-select.
+- Move.
+- Resize.
+- Rotate.
+- Duplicate.
+- Delete.
+- Group.
+- Ungroup.
+- Lock.
+- Hide.
+- Copy.
+- Paste.
+- Align.
+- Distribute.
+- Flip.
+- Layer ordering.
+
+Implement object snapping and selection bounding boxes.
+
+==================================================
+6. CONNECTOR ENGINE
+==================================================
+
+Support:
+
+- Straight connectors.
+- Curved connectors.
+- Orthogonal connectors.
+- Elbow connectors.
+- Arrowheads.
+- Bidirectional arrows.
+- Dashed lines.
+- Labels.
+- Connection anchors.
+
+Implement:
+
+- Automatic anchor selection.
+- Connector recalculation.
+- Endpoint attachment.
+- Collision-aware routing.
+- Connection validation.
+- Object movement updates.
+- Connector editing.
+
+Prevent broken references when connected objects are deleted or duplicated.
+
+==================================================
+7. MIND MAP ENGINE
+==================================================
+
+Implement:
+
+- Central nodes.
+- Parent and child nodes.
+- Branch creation.
+- Sibling nodes.
+- Collapsible branches.
+- Radial layouts.
+- Tree layouts.
+- Automatic spacing.
+- Node styling.
+- Relationship connections.
+- Focus mode.
+
+Support keyboard-driven node creation.
+
+==================================================
+8. FLOWCHART ENGINE
+==================================================
+
+Support:
+
+- Process.
+- Decision.
+- Input.
+- Output.
+- Start.
+- End.
+- Database.
+- Document.
+- Subprocess.
+- Connectors.
+- Conditional labels.
+- Swimlanes.
+
+Implement:
+
+- Automatic layout.
+- Branch validation.
+- Unreachable node detection.
+- Missing connections.
+- Cycle detection.
+- Workflow simulation.
+
+==================================================
+9. UML AND SOFTWARE ARCHITECTURE
+==================================================
+
+Support:
+
+- Class diagrams.
+- Sequence diagrams.
+- Activity diagrams.
+- Use-case diagrams.
+- State-machine diagrams.
+- Component diagrams.
+- Deployment diagrams.
+- Entity relationship diagrams.
+- Network diagrams.
+- Microservice architecture diagrams.
+
+Support editable relationships and structured metadata.
+
+Provide automatic layout tools.
+
+==================================================
+10. UI/UX WIREFRAME STUDIO
+==================================================
+
+Support:
+
+- Web layouts.
+- Mobile layouts.
+- Desktop layouts.
+- Buttons.
+- Forms.
+- Cards.
+- Navigation bars.
+- Sidebars.
+- Modals.
+- Tables.
+- Input fields.
+- Component libraries.
+- Design tokens.
+- Responsive frames.
+- Clickable hotspots.
+- Prototype transitions.
+
+==================================================
+11. ENGINEERING SYMBOL LIBRARY
+==================================================
+
+Create domain-specific symbol libraries.
+
+ELECTRICAL:
+
+- Resistors.
+- Capacitors.
+- Inductors.
+- Diodes.
+- Transistors.
+- Op-amps.
+- Batteries.
+- Ground.
+- Logic gates.
+- Voltage sources.
+
+BIOMEDICAL:
+
+- ECG.
+- EEG.
+- EMG.
+- Pulse oximetry.
+- Medical monitoring.
+- Sensors.
+- Patient systems.
+- Signal acquisition.
+- Medical imaging pipelines.
+
+INDUSTRIAL:
+
+- Pumps.
+- Motors.
+- Valves.
+- Sensors.
+- Controllers.
+- Pipelines.
+- Process components.
+
+Every symbol must have editable properties and appropriate metadata.
+
+==================================================
+12. AI DIAGRAM INTELLIGENCE
+==================================================
+
+Integrate an AI service through a secure backend.
+
+Support:
+
+- Text-to-diagram.
+- Text-to-mind-map.
+- Text-to-flowchart.
+- Text-to-UML.
+- Text-to-system architecture.
+- Text-to-wireframe.
+- Diagram explanation.
+- Diagram summarisation.
+- Diagram validation.
+- Diagram optimisation.
+- Natural-language editing.
+
+Example:
+
+"Generate a complete IoT patient monitoring architecture using ESP32, MAX30102, temperature sensors, cloud storage and a monitoring dashboard."
+
+The AI must return structured, validated diagram data.
+
+Implement preview before insertion.
+
+Allow users to reject or regenerate suggestions.
+
+Do not expose API keys in frontend code.
+
+==================================================
+13. OBJECT AND LAYER MANAGEMENT
+==================================================
+
+Implement:
+
+- Layer creation.
+- Layer renaming.
+- Layer visibility.
+- Layer locking.
+- Layer opacity.
+- Layer ordering.
+- Grouping.
+- Ungrouping.
+- Object metadata.
+- Object properties.
+- Object search.
+- Object duplication.
+
+==================================================
+14. PRESENTATION ENGINE
+==================================================
+
+Implement:
+
+- Presentation frames.
+- Frame ordering.
+- Frame descriptions.
+- Titles.
+- Transition controls.
+- Full-screen mode.
+- Presenter notes.
+- Frame navigation.
+- Presentation preview.
+
+==================================================
+15. VERSION HISTORY
+==================================================
+
+Implement:
+
+- Undo.
+- Redo.
+- Action history.
+- Autosave.
+- Manual snapshots.
+- Restore previous versions.
+- Revision descriptions.
+- Timestamps.
+- Document recovery.
+
+Group related operations into meaningful history transactions.
+
+==================================================
+16. TEMPLATE LIBRARY
+==================================================
+
+Provide templates for:
+
+- Mind maps.
+- Flowcharts.
+- UML.
+- ER diagrams.
+- Network architecture.
+- Software architecture.
+- Biomedical systems.
+- Electrical circuits.
+- Business workflows.
+- Research workflows.
+- UI wireframes.
+
+Allow:
+
+- Template preview.
+- Template duplication.
+- Template search.
+- Template categories.
+- Custom template creation.
+- Template import/export.
+
+==================================================
+17. ASSET LIBRARY
+==================================================
+
+Support:
+
+- SVG icons.
+- Images.
+- Uploaded assets.
+- Custom shapes.
+- Reusable components.
+- Search.
+- Categories.
+- Favourites.
+- Recently used assets.
+
+==================================================
+18. DATA VISUALISATION
+==================================================
+
+Support:
+
+- Bar charts.
+- Line charts.
+- Pie charts.
+- Donut charts.
+- Area charts.
+- Scatter plots.
+- Network graphs.
+- Sankey diagrams.
+- Timelines.
+
+Allow structured data import and visualisation.
+
+==================================================
+19. WORKFLOW AUTOMATION
+==================================================
+
+Implement a visual automation architecture:
+
+TRIGGER → CONDITION → ACTION
+
+Support:
+
+- Automatic layout.
+- Object styling rules.
+- Diagram validation.
+- Snapshot creation.
+- Export automation.
+- Template-based diagram creation.
+
+==================================================
+20. IMPORT AND EXPORT
+==================================================
+
+Export:
+
+- PNG.
+- JPEG.
+- SVG.
+- PDF.
+- JSON.
+- Mermaid.
+
+Import:
+
+- JSON.
+- SVG.
+- PNG as an image asset.
+- Mermaid.
+- CSV for supported structures.
+
+Maintain editable object data where possible.
+
+==================================================
+21. COLLABORATION ARCHITECTURE
+==================================================
+
+Prepare architecture for future:
+
+- Shared workspaces.
+- Live cursors.
+- Multi-user editing.
+- Comments.
+- User presence.
+- Access permissions.
+- Real-time updates.
+- Conflict resolution.
+
+Keep this modular so the core local-first editor works without a backend.
+
+==================================================
+22. DATA MODEL
+==================================================
+
+Create a structured document model.
+
+Document:
+- id
+- name
+- createdAt
+- updatedAt
+- pages
+- metadata
+
+Page:
+- id
+- name
+- objects
+- connectors
+- layers
+- viewport
+- background
+
+Object:
+- id
+- type
+- x
+- y
+- width
+- height
+- rotation
+- fill
+- stroke
+- opacity
+- text
+- layerId
+- metadata
+
+Connector:
+- id
+- sourceObjectId
+- targetObjectId
+- sourceAnchor
+- targetAnchor
+- type
+- style
+- label
+
+Layer:
+- id
+- name
+- visible
+- locked
+- opacity
+- order
+
+Implement schema validation and migration support.
+
+==================================================
+23. PERFORMANCE
+==================================================
+
+Optimise for:
+
+- Thousands of canvas objects.
+- Large diagrams.
+- Smooth zoom.
+- Smooth pan.
+- Efficient selection.
+- Efficient connector updates.
+- Reduced unnecessary React renders.
+- Viewport culling.
+- Spatial indexing.
+- Lazy asset loading.
+
+Avoid storing large image data directly in the main document state.
+
+==================================================
+24. SECURITY AND RELIABILITY
+==================================================
+
+Implement:
+
+- Safe file handling.
+- Input validation.
+- File-size restrictions.
+- SVG sanitisation.
+- Safe import parsing.
+- Error boundaries.
+- Graceful failure handling.
+- Storage quota handling.
+- Autosave recovery.
+- Data validation.
+
+==================================================
+25. TESTING
+==================================================
+
+Use Vitest for unit tests.
+
+Use Playwright for browser testing.
+
+Test:
+
+- Object creation.
+- Object selection.
+- Object movement.
+- Resizing.
+- Rotation.
+- Connectors.
+- Undo/redo.
+- Grouping.
+- Import/export.
+- Autosave.
+- Recovery.
+- Keyboard shortcuts.
+- Responsive behaviour.
+- Large diagrams.
+
+==================================================
+26. DEVELOPMENT TECHNOLOGY
+==================================================
+
+Frontend:
+React + TypeScript + Vite.
+
+Styling:
+Tailwind CSS + CSS variables.
+
+UI:
+shadcn/ui + Lucide React.
+
+State:
+Zustand.
+
+Rendering:
+SVG + Canvas.
+
+Persistence:
+IndexedDB + idb.
+
+AI:
+Gemini API through a secure backend.
+
+Backend expansion:
+FastAPI.
+
+Testing:
+Vitest + Playwright.
+
+Deployment:
+Vercel.
+
+==================================================
+27. DEVELOPMENT PHASES
+==================================================
+
+PHASE 1:
+Architecture, data models, coordinate engine and design system.
+
+PHASE 2:
+Infinite canvas, pan, zoom and object rendering.
+
+PHASE 3:
+Shape creation, selection and manipulation.
+
+PHASE 4:
+Connector engine and grouping.
+
+PHASE 5:
+Undo/redo and local persistence.
+
+PHASE 6:
+Mind maps and flowcharts.
+
+PHASE 7:
+UML, wireframes and engineering libraries.
+
+PHASE 8:
+Import/export and templates.
+
+PHASE 9:
+AI diagram intelligence.
+
+PHASE 10:
+Presentation and analytics.
+
+PHASE 11:
+Performance, security and testing.
+
+PHASE 12:
+Deployment and documentation.
+
+==================================================
+28. STRICT ENGINEERING RULES
+==================================================
+
+1. Do not create a static mockup.
+2. Do not leave non-functional buttons.
+3. Do not fake object interactions.
+4. Do not use hardcoded demo content as the only data source.
+5. Every important tool must perform its intended operation.
+6. Keep the document model consistent.
+7. Maintain clean TypeScript types.
+8. Implement reusable components.
+9. Separate canvas rendering from application state.
+10. Keep all changes undoable where appropriate.
+11. Preserve documents after refresh.
+12. Validate imported files.
+13. Test critical interactions.
+14. Maintain a clean browser console.
+15. Document important engineering decisions.
+
+Do not attempt to implement every module in one generation.
+
+First create the architecture, folder structure, data models, interaction specifications and design tokens.
+
+Then implement one verified development phase at a time.
+
+At the end of each phase:
+
+- Run the application.
+- Execute relevant tests.
+- Fix errors.
+- Verify interactions.
+- Commit working code.
+- Update documentation.
+
+FINAL GOAL:
+
+Deliver FLOWCANVAS as a professional, extensible, high-performance visual engineering platform with an excellent user experience, advanced interactive capabilities and a reliable document architecture.
+
+The final product must be suitable for a public GitHub portfolio, live product demonstration and future commercial SaaS development.
+
+---
+
+# 25. Recommended folder architecture
+
+Don't let the coding agent dump everything into a single component.
+
+Use this structure:
+
+```text
+flowcanvas/
+│
+├── public/
+│   └── assets/
+│
+├── src/
+│   ├── app/
+│   │   ├── App.tsx
+│   │   ├── routes.tsx
+│   │   └── providers/
+│   │
+│   ├── components/
+│   │   ├── toolbar/
+│   │   ├── sidebar/
+│   │   ├── properties/
+│   │   ├── panels/
+│   │   └── common/
+│   │
+│   ├── canvas/
+│   │   ├── CanvasEngine.ts
+│   │   ├── CoordinateSystem.ts
+│   │   ├── Renderer.ts
+│   │   ├── SelectionEngine.ts
+│   │   ├── InteractionEngine.ts
+│   │   ├── GeometryEngine.ts
+│   │   └── ConnectorEngine.ts
+│   │
+│   ├── features/
+│   │   ├── shapes/
+│   │   ├── mindmap/
+│   │   ├── flowchart/
+│   │   ├── uml/
+│   │   ├── wireframe/
+│   │   ├── engineering/
+│   │   ├── templates/
+│   │   ├── presentation/
+│   │   ├── analytics/
+│   │   └── ai/
+│   │
+│   ├── store/
+│   │   ├── canvasStore.ts
+│   │   ├── historyStore.ts
+│   │   └── documentStore.ts
+│   │
+│   ├── persistence/
+│   │   ├── database.ts
+│   │   ├── autosave.ts
+│   │   └── migrations.ts
+│   │
+│   ├── utils/
+│   ├── hooks/
+│   ├── types/
+│   └── styles/
+│
+├── tests/
+├── README.md
+├── package.json
+└── tsconfig.json
+```
+
+# 26. What should we actually build first?
+
+One warning, Kishore: this is a massive product vision. Building all 20 modules to production quality is not a realistic first milestone.
+
+I'd prioritise the following:
+
+| Priority | Feature | Importance |
+|---|---|---|
+| P0 | Infinite canvas | Essential |
+| P0 | Shapes and manipulation | Essential |
+| P0 | Connectors | Essential |
+| P0 | Undo/redo | Essential |
+| P0 | IndexedDB persistence | Essential |
+| P1 | Layers and grouping | High |
+| P1 | Mind maps and flowcharts | High |
+| P1 | Import/export | High |
+| P1 | Templates | High |
+| P2 | UML and engineering library | Advanced |
+| P2 | AI generation | Advanced |
+| P2 | Presentation mode | Advanced |
+| P3 | Real-time collaboration | Future expansion |
+
+**My strongest recommendation:** First build a fantastic canvas engine. Everything else depends on it.
+
+A beautiful diagramming interface with unreliable selection, broken connectors or incorrect undo/redo will immediately lose credibility during a judge's live demonstration.
+
+The real engineering achievement here is the underlying canvas architecture, not the number of toolbar icons.
+
+**Let's build FlowCanvas as a serious engineering product.** 🚀

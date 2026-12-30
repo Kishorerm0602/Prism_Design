@@ -1,0 +1,6 @@
+{
+  "name": "FlowCanvas",
+  "description": "An intelligent infinite visual workspace for diagramming, mind mapping, wireframing, engineering systems, data visualization, and AI-assisted design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
